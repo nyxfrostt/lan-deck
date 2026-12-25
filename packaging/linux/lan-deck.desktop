@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=LAN Deck
+Comment=Telefon jako własny Stream Deck (LAN Macro Pad & PC Controller)
+Exec=lan-deck
+Icon=lan-deck
+Terminal=true
+Categories=Utility;Network;
+Keywords=streamdeck;macro;remote;lan;
